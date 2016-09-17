@@ -1,7 +1,3 @@
-**Add a Vagrant box**
-
-> vagrant box add hashicorp/precise64
-
 **Create a Directory in your home**
 
 > mkdir ${HOME}/www
