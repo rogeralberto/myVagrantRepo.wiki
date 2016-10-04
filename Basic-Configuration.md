@@ -1,4 +1,4 @@
-**Create a Directory in your home**
+**Create a Directory in your home assuming is unix-like system**
 
 > mkdir ${HOME}/www
 
